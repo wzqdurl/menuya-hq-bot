@@ -1,4 +1,3 @@
-{"ts":"2026-10-28T12:40:28Z","http":200,"salud":"{\"ok\": true, \"servicio\": \"menuya-hq-bot\"}"}
 {"ts":"2026-10-28T22:29:25Z","http":200,"salud":"{\"ok\": true, \"servicio\": \"menuya-hq-bot\"}"}
 {"ts":"2026-10-29T05:34:37Z","http":200,"salud":"{\"ok\": true, \"servicio\": \"menuya-hq-bot\"}"}
 {"ts":"2026-10-29T12:49:13Z","http":200,"salud":"{\"ok\": true, \"servicio\": \"menuya-hq-bot\"}"}
@@ -98,3 +97,4 @@
 {"ts":"2026-12-14T07:40:47Z","http":404,"salud":"{\"status\":\"error\",\"code\":404,\"message\":\"Application not found\",\"request_id\":\"Q_eY0pk9TTeKQ0nMyCLmYg\"}"}
 {"ts":"2026-12-15T09:58:11Z","http":404,"salud":"{\"status\":\"error\",\"code\":404,\"message\":\"Application not found\",\"request_id\":\"9Tp4FqmMQa-wxOf8qmzx2A\"}"}
 {"ts":"2026-12-16T05:51:37Z","http":404,"salud":"{\"status\":\"error\",\"code\":404,\"message\":\"Application not found\",\"request_id\":\"iiYrufCMTt2Pw10xezItjw\"}"}
+{"ts":"2026-12-16T17:01:07Z","http":404,"salud":"{\"status\":\"error\",\"code\":404,\"message\":\"Application not found\",\"request_id\":\"7cOe9eb4Sq6llUKbyCLmYg\"}"}
